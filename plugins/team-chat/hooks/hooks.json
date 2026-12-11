@@ -44,17 +44,6 @@
           }
         ]
       }
-    ],
-    "SubagentStop": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/team-chat.sh\" hook",
-            "timeout": 10
-          }
-        ]
-      }
     ]
   }
 }
