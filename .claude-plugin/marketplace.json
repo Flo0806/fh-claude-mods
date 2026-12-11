@@ -29,6 +29,11 @@
       "name": "flo-code",
       "source": "./plugins/flo-code",
       "description": "Ruhiger Desktop-Look: getönte Grautöne, fließender Hintergrund hinter Milchglas, Uhr über dem Prompt"
+    },
+    {
+      "name": "team-chat",
+      "source": "./plugins/team-chat",
+      "description": "Ticket-Board für ein Team aus Claude-Agents: Fragen, Blocker und Funde landen dort, der Lead antwortet ohne Chat-Suche"
     }
   ]
 }

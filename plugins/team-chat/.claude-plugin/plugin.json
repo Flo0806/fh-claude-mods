@@ -1,0 +1,22 @@
+{
+  "name": "team-chat",
+  "version": "0.1.0",
+  "description": "A ticket board for a team of Claude agents: questions, blockers and findings land there, and the lead answers without searching the chat",
+  "author": {
+    "name": "Florian Heuberger"
+  },
+  "keywords": [
+    "team",
+    "agents",
+    "orchestrator",
+    "tickets",
+    "kanban",
+    "mcp"
+  ],
+  "license": "MIT",
+  "network": {
+    "hosts": [
+      "127.0.0.1"
+    ]
+  }
+}

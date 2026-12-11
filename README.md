@@ -11,6 +11,7 @@ A Claude Code plugin marketplace with small mods that change Claude Code's own i
 | [clauguard](plugins/clauguard) | Usage budget per run and a handoff before the context fills: wrap up, `/remember`, compact, carry on      |
 | [clautodo](plugins/clautodo)   | Project todo list in `.todo/*.md`, progress shown under the prompt                                        |
 | [flo-code](plugins/flo-code)   | Calm desktop look: tinted grays, a slowly flowing backdrop behind frosted glass, a clock above the prompt |
+| [team-chat](plugins/team-chat) | Ticket board for a team of Claude agents; needs the team-chat app                                         |
 
 ## Install
 

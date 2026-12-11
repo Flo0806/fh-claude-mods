@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "team-chat": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/team-chat.sh",
+      "args": ["mcp"]
+    }
+  }
+}
